@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Om Siden | Hvilken Lemur er du?</title>
+    <link rel="stylesheet" href="general.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <link rel="stylesheet" href="https://use.typekit.net/ibh2fdw.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:ital,wght@0,1..1000;1,1..1000&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=arrow_back_ios_new,arrow_circle_right,arrow_forward,arrow_forward_ios" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon/favicon-16x16.png" />
+    <link rel="manifest" href="favicon/site.webmanifest" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <img src="imgs/drawings/fullbody-flat-yellow.webp" alt="Logo" />
+        </div>
+        <ul class="menu">
+          <li class="top"><a href="index.html">forside</a></li>
+          <li><a href="om_lemurer.html">om lemurer</a></li>
+          <li><a href="galleri.html">galleri</a></li>
+          <li class="bottom"><a href="om_siden.html">om siden</a></li>
+        </ul>
+        <button class="burger" aria-label="see menu">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main class="omsiden">
+      <a id="omsidentop"></a>
+      <div class="pagetitle">
+        <h1>Om Siden</h1>
+      </div>
+      <section>
+        <div class="grid_1-1">
+          <div class="textbox m0-0-40">
+            <h2 class="h2p">H2 Overskrift</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis error beatae eum est perferendis itaque eligendi voluptatibus consequuntur non. Recusandae ducimus illum quia molestiae harum.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero doloribus labore suscipit sunt dolor minus, explicabo repellendus nihil alias consequatur magnam eveniet aut ipsam mollitia architecto laboriosam sed optio numquam.</p>
+            <br />
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. <br />Harum, quia <a href="">link</a></p>
+          </div>
+          <div class="slideshow">
+            <figure class="carousel">
+              <div class="slides">
+                <input type="radio" name="radio-buttons" id="img-1" checked />
+                <div class="slide-container">
+                  <div class="slide-image">
+                    <img src="imgs/om_siden/3-2placeholder.webp" alt="placeholder picture" />
+                  </div>
+                  <div class="carousel-controls">
+                    <label for="img-3" class="prev-slide">
+                      <span class="material-symbols-outlined">arrow_back_ios_new</span>
+                    </label>
+                    <label for="img-2" class="next-slide">
+                      <span class="material-symbols-outlined">arrow_forward_ios</span>
+                    </label>
+                  </div>
+                </div>
+                <input type="radio" name="radio-buttons" id="img-2" />
+                <div class="slide-container">
+                  <div class="slide-image">
+                    <img src="imgs/om_siden/3-2placeholder.webp" alt="placeholder picture" />
+                  </div>
+                  <div class="carousel-controls">
+                    <label for="img-1" class="prev-slide">
+                      <span class="material-symbols-outlined">arrow_back_ios_new</span>
+                    </label>
+                    <label for="img-3" class="next-slide">
+                      <span class="material-symbols-outlined">arrow_forward_ios</span>
+                    </label>
+                  </div>
+                </div>
+                <input type="radio" name="radio-buttons" id="img-3" />
+                <div class="slide-container">
+                  <div class="slide-image">
+                    <img src="imgs/om_siden/3-2placeholder.webp" alt="placeholder picture" />
+                  </div>
+                  <div class="carousel-controls">
+                    <label for="img-2" class="prev-slide">
+                      <span class="material-symbols-outlined">arrow_back_ios_new</span>
+                    </label>
+                    <label for="img-1" class="next-slide">
+                      <span class="material-symbols-outlined">arrow_forward_ios</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="carousel-dots">
+                  <label for="img-1" class="carousel-dot" id="img-dot-1"></label>
+                  <label for="img-2" class="carousel-dot" id="img-dot-2"></label>
+                  <label for="img-3" class="carousel-dot" id="img-dot-3"></label>
+                </div>
+              </div>
+
+              <figcaption>Billeder af:</figcaption>
+            </figure>
+          </div>
+          <div class="m40-0">
+            <h3 class="h3p">H3 - Featured Title</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facere delectus doloremque, itaque in ea magnam rem a eligendi optio accusamus?</p>
+            <br />
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus est consequuntur maxime dignissimos quaerat distinctio debitis tempora ipsa non natus facere minima asperiores pariatur officiis, similique aliquid esse temporibus nemo!</p>
+            <br />
+            <div class="flex">
+              <a href="">link</a>
+              <a href="">link</a>
+              <a href="">link</a>
+              <a href="">link</a>
+            </div>
+            <br />
+            <hr />
+          </div>
+
+          <div class="textbox m20-0">
+            <img src="imgs/om_siden/1-1placeholder.webp" alt="" />
+            <h4 class="h4p">H4 - Featured Title</h4>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem ea veniam fugiat doloribus praesentium ut.</p>
+            <br />
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis aliquid repudiandae quidem sint quae repellendus ipsa a sapiente corrupti corporis?</p>
+          </div>
+        </div>
+      </section>
+      <div class="tothetop">
+        <a href="#omsidentop"><span class="material-symbols-outlined">arrow_forward_ios</span></a>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer">
+        <div class="navbox">
+          <ul class="footernav">
+            <li><a href="index.html">Forside</a></li>
+
+            <li><a href="om_lemurer.html">Om Lemurer</a></li>
+
+            <li><a href="galleri.html">Galleri</a></li>
+
+            <li><a href="om_siden.html">Om Siden</a></li>
+          </ul>
+          <img src="imgs/logo.webp" alt="logo" />
+        </div>
+        <p>All photos are borrowed from <a href="https://lemur.duke.edu/">Duke Lemur Center</a> - check out their website!</p>
+        <br />
+        <hr />
+        <br />
+        <p class="madeby">Lavet af <span>Laura</span></p>
+      </div>
+    </footer>
+    <script src="menu.js"></script>
+  </body>
+</html>
